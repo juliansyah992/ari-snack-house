@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480">
+  <defs>
+    <linearGradient id="hbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#17335e"/>
+      <stop offset="100%" stop-color="#0b1b36"/>
+    </linearGradient>
+    <linearGradient id="hgold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#d4a017"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" rx="28" fill="url(#hbg)"/>
+  <circle cx="510" cy="110" r="90" fill="#d4a017" fill-opacity="0.14"/>
+  <circle cx="130" cy="380" r="110" fill="#ffffff" fill-opacity="0.06"/>
+  <!-- Snack Jar / Bowl centerpiece -->
+  <ellipse cx="320" cy="325" rx="175" ry="38" fill="#071226" opacity="0.5"/>
+  <path d="M165 255 Q320 385 475 255 Z" fill="#f8fafc"/>
+  <ellipse cx="320" cy="255" rx="155" ry="30" fill="#e2e8f0"/>
+  <!-- Assorted Crispy Snacks -->
+  <ellipse cx="245" cy="232" rx="44" ry="22" transform="rotate(-15 245 232)" fill="url(#hgold)" stroke="#b45309" stroke-width="2"/>
+  <ellipse cx="320" cy="212" rx="46" ry="24" transform="rotate(8 320 212)" fill="#fbbf24" stroke="#b45309" stroke-width="2"/>
+  <ellipse cx="390" cy="232" rx="42" ry="21" transform="rotate(20 390 232)" fill="#f59e0b" stroke="#b45309" stroke-width="2"/>
+  <rect x="260" y="160" width="16" height="75" rx="8" transform="rotate(-18 268 197)" fill="#5c3317"/>
+  <rect x="355" y="155" width="16" height="75" rx="8" transform="rotate(16 363 192)" fill="#4a2511"/>
+  <rect x="275" y="238" width="52" height="22" rx="11" transform="rotate(-5 301 249)" fill="#ef4444"/>
+  <rect x="330" y="236" width="50" height="22" rx="11" transform="rotate(12 355 247)" fill="#ea580c"/>
+  <!-- Badge -->
+  <rect x="195" y="388" width="250" height="42" rx="21" fill="url(#hgold)"/>
+  <text x="320" y="414" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="800" fill="#0b1b36" letter-spacing="1">100% RENYAH &amp; HALAL</text>
+</svg>
